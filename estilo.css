@@ -1,0 +1,219 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem 0 0 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.universo {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.universo h2 {
+    margin-top: 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #eee;
+}
+
+#marvel h2 {
+    color: #e62429;
+}
+
+#marvel {
+    border-left: 5px solid #e62429;
+}
+
+#dc h2 {
+    color: #0066cc;
+}
+
+#dc {
+    border-left: 5px solid #0066cc;
+}
+
+#outros h2 {
+    color: #2ecc71;
+}
+
+#outros {
+    border-left: 5px solid #2ecc71;
+}
+
+.heroi {
+    margin-bottom: 2rem;
+}
+
+.hero-header {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-image {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.hero-info h3 {
+    margin-top: 0;
+    color: #2c3e50;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #2c3e50;
+    display: inline-block;
+}
+
+ul, ol {
+    padding-left: 1.2rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+    .hero-header {
+        flex-direction: column;
+    }
+    
+    .hero-image {
+        width: 100%;
+        height: auto;
+    }
+    
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+mark {
+    background-color: #fff3cd;
+    color: #856404;
+    font-weight: bold;
+    padding: 0.1em 0.3em;
+    border-radius: 3px;
+}
+
+/* Estilo para a lista de heróis em breve */
+.heroes-coming-soon {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.heroes-coming-soon li {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #1a1a2e;
+    transition: transform 0.2s ease;
+}
+
+.heroes-coming-soon li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.heroes-coming-soon b {
+    color: #1a1a2e;
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 1.1em;
+}
